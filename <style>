@@ -7,20 +7,20 @@
 <title>SmartTools Hub</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#10131d;color:white}
-header{text-align:center;padding:35px 15px;background:#191f30}
-header h1{color:#ffbd59;margin:0}
-header p{color:#c5c9d5}
+body{margin:0;font-family:Arial,sans-serif;background:#ffffff;color:#1e40af}
+header{text-align:center;padding:35px 15px;background:#eff6ff}
+header h1{color:#2563eb;margin:0}
+header p{color:#1e40af}
 main{max-width:950px;margin:30px auto;padding:15px}
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.card{background:#1c2435;padding:22px;border-radius:14px;border:1px solid #343e52}
-.card h2{color:#ffbd59;margin-top:0}
-input,select,textarea,button{width:100%;padding:12px;margin:7px 0;border-radius:7px;border:1px solid #49536a;font-size:15px}
-input,select,textarea{background:#101827;color:white}
-button{background:#e84b4b;color:white;border:0;cursor:pointer;font-weight:bold}
-button:hover{background:#c93434}
-.result{color:#65e6a0;overflow-wrap:anywhere}
-footer{text-align:center;padding:25px;color:#9ca3af}
+.card{background:#f8fafc;padding:22px;border-radius:14px;border:1px solid #bfdbfe}
+.card h2{color:#2563eb;margin-top:0}
+input,select,textarea,button{width:100%;padding:12px;margin:7px 0;border-radius:7px;border:1px solid #93c5fd;font-size:15px}
+input,select,textarea{background:#ffffff;color:#1e40af}
+button{background:#2563eb;color:white;border:0;cursor:pointer;font-weight:bold}
+button:hover{background:#1d4ed8}
+.result{color:#15803d;overflow-wrap:anywhere}
+footer{text-align:center;padding:25px;color:#64748b}
 </style>
 </head>
 <body>
