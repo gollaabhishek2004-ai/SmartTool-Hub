@@ -7,7 +7,7 @@
 <title>SmartTools Hub</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#ffffff;color:#1e40af}
+body{margin:0;font-family:Arial,sans-serif;background:#fff;color:#1e40af}
 header{text-align:center;padding:35px 15px;background:#eff6ff}
 header h1{color:#2563eb;margin:0}
 header p{color:#1e40af}
@@ -16,7 +16,7 @@ main{max-width:950px;margin:30px auto;padding:15px}
 .card{background:#f8fafc;padding:22px;border-radius:14px;border:1px solid #bfdbfe}
 .card h2{color:#2563eb;margin-top:0}
 input,select,textarea,button{width:100%;padding:12px;margin:7px 0;border-radius:7px;border:1px solid #93c5fd;font-size:15px}
-input,select,textarea{background:#ffffff;color:#1e40af}
+input,select,textarea{background:#fff;color:#1e40af}
 button{background:#2563eb;color:white;border:0;cursor:pointer;font-weight:bold}
 button:hover{background:#1d4ed8}
 .result{color:#15803d;overflow-wrap:anywhere}
@@ -30,7 +30,6 @@ footer{text-align:center;padding:25px;color:#64748b}
 </header>
 <main>
 <div class="tools">
-
 <section class="card">
 <h2>🧮 Calculator</h2>
 <input id="num1" type="number" placeholder="First number">
@@ -44,7 +43,6 @@ footer{text-align:center;padding:25px;color:#64748b}
 <button onclick="calculate()">Calculate</button>
 <p class="result" id="calcResult">Result appears here</p>
 </section>
-
 <section class="card">
 <h2>📊 Percentage Calculator</h2>
 <input id="percent" type="number" placeholder="Percentage">
@@ -52,7 +50,6 @@ footer{text-align:center;padding:25px;color:#64748b}
 <button onclick="percentage()">Calculate</button>
 <p class="result" id="percentResult"></p>
 </section>
-
 <section class="card">
 <h2>⚖️ Unit Converter</h2>
 <input id="unitValue" type="number" placeholder="Enter value">
@@ -65,40 +62,34 @@ footer{text-align:center;padding:25px;color:#64748b}
 <button onclick="convert()">Convert</button>
 <p class="result" id="unitResult"></p>
 </section>
-
 <section class="card">
 <h2>🎂 Age Calculator</h2>
 <input id="dob" type="date">
 <button onclick="ageCalculate()">Calculate Age</button>
 <p class="result" id="ageResult"></p>
 </section>
-
 <section class="card">
 <h2>✅ To-do List</h2>
 <input id="task" placeholder="Enter your task">
 <button onclick="addTask()">Add Task</button>
 <ul id="taskList"></ul>
 </section>
-
 <section class="card">
 <h2>📝 Quick Notes</h2>
 <textarea id="notes" rows="5" placeholder="Write your notes here..."></textarea>
 <button onclick="saveNotes()">Save Notes</button>
 <p class="result" id="noteResult"></p>
 </section>
-
 </div>
 </main>
 <footer>© 2026 SmartTools Hub | Free tools for everyone</footer>
-
 <script>
 function calculate(){
 let a=Number(document.getElementById('num1').value);
 let b=Number(document.getElementById('num2').value);
 let op=document.getElementById('operation').value;
 if(document.getElementById('num1').value===''||document.getElementById('num2').value===''){
-document.getElementById('calcResult').textContent='Enter both numbers';
-return;
+document.getElementById('calcResult').textContent='Enter both numbers';return;
 }
 let r=op==='add'?a+b:op==='sub'?a-b:op==='mul'?a*b:b===0?'Cannot divide by zero':a/b;
 document.getElementById('calcResult').textContent='Result: '+r;
